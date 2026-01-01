@@ -1,0 +1,10 @@
+#no muestre carpeta other
+other/
+#no muestre archivos temporales de jupyter
+*.ipynb_checkpoints
+#no muestre archivos de entorno virtual
+venv/
+env/
+#no muestre archivos de caché de python
+__pycache__/
+*.pyc
