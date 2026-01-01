@@ -5,6 +5,8 @@ other/
 #no muestre archivos de entorno virtual
 venv/
 env/
+#archivo .env
+.env
 #no muestre archivos de caché de python
 __pycache__/
 *.pyc
